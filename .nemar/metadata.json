@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "FRL Handwriting: Handwriting Decoding from Surface Electromyography",
-  "description": "This dataset comprises wrist-based surface electromyography (sEMG) recordings from 100 participants performing imagined handwriting tasks. Participants wrote prompted text in air without a physical writing surface, using a 16-channel sEMG wristband sampled at 2000 Hz. The dataset includes approximately 700 sessions (~7 per participant) and serves as a benchmark for developing non-invasive neuromotor interfaces for text entry in augmented/virtual reality and mobile computing applications.",
-  "methods_description": "Participants wore a 16-channel sEMG wristband (sEMG-RD) on the dominant wrist, sampled at 2000 Hz with bipolar differential referencing. During each ~11-minute session, participants performed air-writing of 96 prompted phrases while holding their fingers together as if holding an invisible pen. Recordings were conducted with participants in both sitting and standing postures.",
+  "description": "This dataset contains wrist-based surface electromyography (sEMG) recordings from 100 participants performing imagined handwriting (air-writing) of prompted text, holding their fingers together as if gripping an invisible pen. Recordings were made from a single dominant-wrist 16-channel band sampled at 2000 Hz, across roughly 700 sessions. It supports research on keyboard-free text entry for AR/VR and mobile computing, personalization, and sequence modeling.",
+  "methods_description": "Participants wore a single 16-channel sEMG wristband (sEMG-RD, bipolar differential, 2000 Hz) on the dominant wrist. Prompted phrases appeared on screen and participants wrote them in the air without a writing surface. Each session lasted about 11 minutes and included 96 prompts, with posture changes between sitting and standing.",
   "license": "CC-BY-NC 4.0",
   "authors": {
     "Patrick Kaifosh": {},
@@ -17,46 +17,32 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "sEMG"
+      "term": "surface EMG"
     },
     {
-      "term": "motor imagery"
+      "term": "handwriting recognition"
     },
     {
-      "term": "handwriting decoding"
+      "term": "air-writing"
     },
     {
-      "term": "brain-computer interfaces"
+      "term": "human-computer interaction"
     },
     {
-      "term": "text entry"
-    },
-    {
-      "term": "neural decoding"
+      "term": "neuromotor interface"
     },
     {
       "term": "wearable sensors"
-    },
-    {
-      "term": "augmented reality"
-    },
-    {
-      "term": "virtual reality"
     }
   ],
   "related_identifiers": [
     {
       "identifier": "10.1038/s41586-025-09255-w",
       "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm000106",
-      "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=nm000106",
+      "identifier": "https://github.com/nemarDatasets/nm000106",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     },
@@ -66,9 +52,9 @@
       "relation_type": "IsIdenticalTo"
     },
     {
-      "identifier": "10.82901/nemar.nm000106",
-      "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "identifier": "https://nemar.org/dataset/nm000106",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "funding_references": [
@@ -80,5 +66,16 @@
   "modalities": [
     "emg"
   ],
-  "source_hash": "e440a58f1540aa300797d4ea83259b8e138e3a3f1fc7941d4f5920a77d6fc601"
+  "sizes": [
+    "75.54 GB (1615 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".gitattributes",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "c0f440f4203de67fe0c5b05d515576f1871faccc1bd5a54feeaf8d538ce31156"
 }
