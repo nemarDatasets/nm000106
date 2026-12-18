@@ -1,5 +1,5 @@
 2.0.1 2026-12-18
-  - Fixed BIDS validation errors: removed the placeholder EpochLength "n/a" from 807 EMG sidecars and made Funding and EthicsApprovals lists in dataset_description.json.
+  - Fixed BIDS validation errors: removed the placeholder EpochLength "n/a" from 807 EMG sidecars, rounded float noise in RecordingDuration (for example 564.8200000000001 to 564.82) where present, and made Funding and EthicsApprovals lists in dataset_description.json.
 
 2.0.0
   - Published version.
